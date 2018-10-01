@@ -1,1 +1,0 @@
-Setting up CI/CD Server
