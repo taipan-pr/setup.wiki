@@ -1,5 +1,3 @@
-# Windows 10
-
 1. [Chrome](https://www.google.com/chrome/)
 2. [Firefox](https://www.mozilla.org/) (Alternative browser)
 3. [Visual Studio](https://visualstudio.microsoft.com/downloads/)
