@@ -1,0 +1,1 @@
+## [Home](/dewnoibkk/setup/wiki)
