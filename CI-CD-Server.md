@@ -25,6 +25,7 @@ choco install visualstudio2017buildtools;
 choco install sql-server-management-studio;
 choco install nssm;
 choco install winrar;
+choco install javaruntime;
 ```
 4. Install [TeamCity](https://www.jetbrains.com/teamcity/download/)
     * TeamCity Setup [Reference ](https://confluence.jetbrains.com/display/TCD18/Setting+up+TeamCity+with+MS+SQL+Server)
